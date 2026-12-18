@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NAP Consistency Checker · Free tool by Los Angeles SEO®</title>
+<meta name="description" content="Compare your business name, address and phone across directories and spot every mismatch.">
+<link rel="stylesheet" href="tools.css">
+</head>
+<body>
+<div class="wrap">
+<nav class="ft-nav"><a href="index.html">All tools</a><a href="nap-consistency-checker.html">NAP Consistency Checker</a><a href="directory-checker.html">Directory Checker</a><a href="listing-description-fitter.html">Listing Description Fitter</a></nav>
+<h1 class="page-title">NAP Consistency Checker</h1>
+<p class="page-lead">Compare your business name, address and phone across directories and spot every mismatch.</p>
+<div class="ft-app" data-tool="nap-consistency-checker">
+      <div class="card card-pad">
+  <h2 class="h-sm">1. Your official details</h2>
+  <div class="ft-grid3">
+    <label class="ft-field"><span>Business name</span><input type="text" id="napName" placeholder="Sunset Family Dental"></label>
+    <label class="ft-field"><span>Address</span><input type="text" id="napAddr" placeholder="123 Main St Suite 200, Los Angeles, CA 90048"></label>
+    <label class="ft-field"><span>Phone</span><input type="tel" id="napPhone" placeholder="(310) 555-0100"></label>
+  </div>
+</div>
+<div class="card card-pad" style="margin-top:16px">
+  <div class="ft-head"><h2 class="h-sm">2. Your listings</h2>
+    <div class="ft-actions"><button type="button" class="btn btn-sm" id="napPasteToggle">Paste many</button><button type="button" class="btn btn-sm" id="napAdd">Add listing</button></div>
+  </div>
+  <div id="napPasteBox" hidden>
+    <p class="small muted">One listing per line: <code>Source | Name | Address | Phone</code></p>
+    <textarea id="napPaste" rows="5" placeholder="Yelp | Sunset Family Dental | 123 Main Street Ste 200, Los Angeles, CA 90048 | 310-555-0100"></textarea>
+    <button type="button" class="btn btn-sm btn-primary" id="napImport" style="margin-top:8px">Add these listings</button>
+  </div>
+  <div id="napRows" class="nap-rows"></div>
+</div>
+<div class="ft-run"><button type="button" class="btn btn-lg btn-primary" id="napCheck">Check consistency</button></div>
+<div id="napResult" class="card card-pad ft-result" hidden></div>
+    </div>
+<p class="ft-foot">Free · No sign-up · Runs in your browser · By <a href="https://losangelesseoinc.com/">Los Angeles SEO®</a> · Live version: <a href="https://dirhub.dev/tools">dirhub.dev/tools</a></p>
+</div>
+<script src="tools.js"></script>
+</body>
+</html>
